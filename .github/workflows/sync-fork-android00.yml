@@ -37,7 +37,6 @@ jobs:
             # "cat3399/blbl:zxgv5/a-blbl"
             # "fantasytyx/bv:zxgv5/a-fantasy-bv"
             "fcitx5-android/fcitx5-android:zxgv5/a-fcitx5-android"
-            "f-droid/fdroidclient:zxgv5/a-fdroidclient"
             "cyanonoob/flauncher:zxgv5/a-flauncher"
             "slapperwan/gh4a:zxgv5/a-gh4a"
             "OpenHub-Store/Github-Store:zxgv5/a-Github-Store"
